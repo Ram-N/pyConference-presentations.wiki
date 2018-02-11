@@ -1,4 +1,4 @@
-[Back to All Conferences]()
+[Back to All Conferences](https://github.com/Ram-N/pyConference-presentations/wiki/List-of-Python-Conferences)
 
 * The Wild West of Data Wrangling | Sarah Guido | [Slideshare](https://www.slideshare.net/SarahGuido/the-wild-west-of-data-wrangling-pytn-87752468)
 
@@ -9,6 +9,14 @@
     ** Notes taken by Robert Roskam can be found [here](https://gist.github.com/raiderrobert/e46435f96a43ec04427daf46184ce9f5)
 
 
+* Loop Better | Trey Hunner | [Slides](http://treyhunner.com/loop-better/#/)
+
+* Comprehensible Comprehensions | Trey Hunner | [Slides](http://treyhunner.com/comprehensible-comprehensions/#/)
+
 Lightning Talks:
 
 * You need a hobby | Katie Cunningham | [Slides](https://docs.google.com/presentation/d/1vhvLSqvhdMhIRT4c17GZSqLfGmTBaHVv4q4Yt_SAWWo/edit)
+
+
+
+[Back to All Conferences](https://github.com/Ram-N/pyConference-presentations/wiki/List-of-Python-Conferences)
