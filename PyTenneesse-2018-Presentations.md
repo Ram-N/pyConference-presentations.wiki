@@ -8,12 +8,12 @@
 
 * **Natural Language Analysis of Song Lyrics** | Anton McConville  | [Github](https://github.com/IBM-Cloud/ziggy)
 
- - [Original Blog Post](https://www.ibm.com/blogs/bluemix/2017/01/natural-language-analysis-of-david-bowie-personas/)
+   - [Original Blog Post](https://www.ibm.com/blogs/bluemix/2017/01/natural-language-analysis-of-david-bowie-personas/)
 
 * **Stumbling Through Django and How Not To** | Melanie Crutchfield | 
 
   - [YouTube Video 1](https://www.youtube.com/watch?v=QnJx95MpWMg) 
-  - [YouTube Video 2] (https://www.youtube.com/watch?v=bxCp3Ciwjm0)
+  - [YouTube Video 2](https://www.youtube.com/watch?v=bxCp3Ciwjm0)
 
 * **Hands on Machine Learning with Scikit-Learn** | [Slides](http://slides.com/johnberryman/deck-10/fullscreen#/) | [John Berryman](@JnBrymn) 
 
@@ -31,6 +31,8 @@
 * **Getting started with Django's Authentication System** | Julia Looney | [Google Drive pdf](https://drive.google.com/file/d/0BzKcUOrSOL4iZHZGXzdmbTR3X0U/view)
 
 * **Identifying Confusion Amongst Python Programmers - Data Science Toolsets and Workflows Demonstrated** | Kevin Moore | [Google Drive Slides](https://docs.google.com/presentation/d/e/2PACX-1vSgyeJucO-RZ0730CCMdfw-rziMUsSsJTwGv0MInt_aG3J7HbLESlXwU5yiV5wzfJlaybRY3lgwZCPt/pub?start=false&loop=false&delayms=60000&slide=id.g32f92c9824_0_151)
+
+* **Building an Industrial Monitoring System using Python & Django** | Michael Clark & Michael Hespenheide | [Google Drive](https://docs.google.com/presentation/d/1iEqFS2U1HQs36i2E5fqRKpX7GWrb3aEMI9VZOeicYmM/edit#slide=id.g30bd5cbf7e_0_28)
 
 ### Lightning Talks:
 
