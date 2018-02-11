@@ -1,6 +1,11 @@
 [Back to All Conferences](https://github.com/Ram-N/pyConference-presentations/wiki/List-of-Python-Conferences)
 
+[Full list of talk at PyTenneesse 2018](https://www.pytennessee.org/schedule/list/)
+ - Note that this link is not permanent.
+
 * **The Wild West of Data Wrangling** | Sarah Guido | [Slideshare](https://www.slideshare.net/SarahGuido/the-wild-west-of-data-wrangling-pytn-87752468)
+
+* **Natural Language Analysis of Song Lyrics** | Anton McConville  | [Github](https://github.com/IBM-Cloud/ziggy)
 
 * **Hands on Machine Learning with Scikit-Learn** | [Slides](http://slides.com/johnberryman/deck-10/fullscreen#/) | [John Berryman](@JnBrymn) 
 
