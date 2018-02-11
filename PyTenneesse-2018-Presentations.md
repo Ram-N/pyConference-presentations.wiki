@@ -7,6 +7,11 @@
 
 * **Natural Language Analysis of Song Lyrics** | Anton McConville  | [Github](https://github.com/IBM-Cloud/ziggy)
 
+* **Stumbling Through Django and How Not To** | Melanie Crutchfield | 
+
+  - [YouTube](https://www.youtube.com/watch?v=QnJx95MpWMg) 
+  - (https://www.youtube.com/watch?v=bxCp3Ciwjm0)
+
 * **Hands on Machine Learning with Scikit-Learn** | [Slides](http://slides.com/johnberryman/deck-10/fullscreen#/) | [John Berryman](@JnBrymn) 
 
 *  **Identifying Confusion Amongst Python Programmers** | Kevin Moore | [Git Repo](https://docs.google.com/presentation/d/1vhvLSqvhdMhIRT4c17GZSqLfGmTBaHVv4q4Yt_SAWWo/edit)
