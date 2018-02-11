@@ -8,6 +8,8 @@
 
 * **Natural Language Analysis of Song Lyrics** | Anton McConville  | [Github](https://github.com/IBM-Cloud/ziggy)
 
+ - [Original Blog Post](https://www.ibm.com/blogs/bluemix/2017/01/natural-language-analysis-of-david-bowie-personas/)
+
 * **Stumbling Through Django and How Not To** | Melanie Crutchfield | 
 
   - [YouTube Video 1](https://www.youtube.com/watch?v=QnJx95MpWMg) 
