@@ -30,6 +30,8 @@
 
 ## Sunday, Feb. 11th
 
+* **Emotional Intelligence for Engineers** | April Wensel | [Slideshare](https://www.slideshare.net/AprilWensel/emotional-intelligence-for-engineers-at-pytennessee)
+
 * **Getting started with Django's Authentication System** | Julia Looney | [Google Drive pdf](https://drive.google.com/file/d/0BzKcUOrSOL4iZHZGXzdmbTR3X0U/view)
 
 
