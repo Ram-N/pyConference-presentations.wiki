@@ -2,6 +2,8 @@
 
 # [Full list of talks at PyTenneesse 2018](https://www.pytennessee.org/schedule/list/)
 
+## Saturday, Feb. 10th
+
 * **The Wild West of Data Wrangling** | Sarah Guido | [Slideshare](https://www.slideshare.net/SarahGuido/the-wild-west-of-data-wrangling-pytn-87752468)
 
 * **Natural Language Analysis of Song Lyrics** | Anton McConville  | [Github](https://github.com/IBM-Cloud/ziggy)
@@ -22,12 +24,13 @@
 
 * **Comprehensible Comprehensions** | Trey Hunner | [Slides](http://treyhunner.com/comprehensible-comprehensions/#/)
 
-## Sunday
+## Sunday, Feb. 11th
 
 * **Getting started with Django's Authentication System** | Julia Looney | [Google Drive pdf](https://drive.google.com/file/d/0BzKcUOrSOL4iZHZGXzdmbTR3X0U/view)
 
+* **Identifying Confusion Amongst Python Programmers - Data Science Toolsets and Workflows Demonstrated** | Kevin Moore | [Google Drive Slides](https://docs.google.com/presentation/d/e/2PACX-1vSgyeJucO-RZ0730CCMdfw-rziMUsSsJTwGv0MInt_aG3J7HbLESlXwU5yiV5wzfJlaybRY3lgwZCPt/pub?start=false&loop=false&delayms=60000&slide=id.g32f92c9824_0_151)
 
-Lightning Talks:
+### Lightning Talks:
 
 * **You need a hobby** | Katie Cunningham | [Slides](https://docs.google.com/presentation/d/1vhvLSqvhdMhIRT4c17GZSqLfGmTBaHVv4q4Yt_SAWWo/edit)
 
