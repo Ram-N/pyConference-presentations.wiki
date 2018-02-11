@@ -1,7 +1,6 @@
 [Back to All Conferences](https://github.com/Ram-N/pyConference-presentations/wiki/List-of-Python-Conferences)
 
-[Full list of talk at PyTenneesse 2018](https://www.pytennessee.org/schedule/list/)
- - Note that this link is not permanent.
+# [Full list of talks at PyTenneesse 2018](https://www.pytennessee.org/schedule/list/)
 
 * **The Wild West of Data Wrangling** | Sarah Guido | [Slideshare](https://www.slideshare.net/SarahGuido/the-wild-west-of-data-wrangling-pytn-87752468)
 
@@ -21,7 +20,12 @@
 
 * **Loop Better** | Trey Hunner | [Slides](http://treyhunner.com/loop-better/#/)
 
-* **Comprehensible Comprehensions **| Trey Hunner | [Slides](http://treyhunner.com/comprehensible-comprehensions/#/)
+* **Comprehensible Comprehensions** | Trey Hunner | [Slides](http://treyhunner.com/comprehensible-comprehensions/#/)
+
+## Sunday
+
+* **Getting started with Django's Authentication System** | Julia Looney | [Google Drive pdf](https://drive.google.com/file/d/0BzKcUOrSOL4iZHZGXzdmbTR3X0U/view)
+
 
 Lightning Talks:
 
