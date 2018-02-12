@@ -52,5 +52,6 @@
 
 * **You need a hobby** | Katie Cunningham | [Slides](https://docs.google.com/presentation/d/1vhvLSqvhdMhIRT4c17GZSqLfGmTBaHVv4q4Yt_SAWWo/edit)
 
+* **I Am Open Source (And So Can You!)** | Aly Sivji | [Slides](https://docs.google.com/presentation/d/13m9-QV2C55MHHTtxv0PNPjb5wxlFeHcecX8H57YZTHQ/edit#slide=id.g28e954b0ec_0_0)
 
 [Back to All Conferences](https://github.com/Ram-N/pyConference-presentations/wiki/List-of-Python-Conferences)
