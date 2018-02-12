@@ -38,6 +38,8 @@
 
 * **Getting started with Django's Authentication System** | Julia Looney | [Google Drive pdf](https://drive.google.com/file/d/0BzKcUOrSOL4iZHZGXzdmbTR3X0U/view)
 
+* **More testing with few tests: An exploration of property-based testing** | Derik Pell | [Github Reveal.js slides](https://github.com/gignosko/PyTN_2018)
+
 * **Wicked Production SQLAlchemy** | Jason Myers | [Github](https://github.com/jasonamyers/wicked-sqlalchemy)
 
 * **Building an Industrial Monitoring System using Python & Django** | Michael Clark & Michael Hespenheide | [Google Drive](https://docs.google.com/presentation/d/1iEqFS2U1HQs36i2E5fqRKpX7GWrb3aEMI9VZOeicYmM/edit#slide=id.g30bd5cbf7e_0_28)
