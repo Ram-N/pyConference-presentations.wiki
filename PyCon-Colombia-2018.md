@@ -6,6 +6,9 @@ The main page for the conference is at: https://www.pycon.co/
  
 * **Introduction to Recommendation Systems** | Manuel Ignacio Franco Galeano | [ODP Slides Github](https://github.com/maigfrga/nt-recommend/blob/master/documentation/pycon/Intro%20Recsys.odp)
 
+* **Audio signal analysis with python** | Jose Ricardo Zapata | [Github](https://github.com/JoseRZapata/Pycon2018Colombia)
+    - Has a Jupyter Notebook
+
 
 
 
