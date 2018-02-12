@@ -32,6 +32,8 @@
 
 * **Emotional Intelligence for Engineers** | April Wensel | [Slideshare](https://www.slideshare.net/AprilWensel/emotional-intelligence-for-engineers-at-pytennessee)
 
+* **Developing Microservices with Flask, React, and Docker** | Michael Herman | [Slides online](http://mherman.org/presentations/pytn-2018/#1)
+
 * **What To Expect When You're Expiring: Safety Rules For __del__** | A. Jesse Jiryu Davis | [Blog post](https://emptysqua.re/blog/further-reading-what-to-expect-when-youre-expiring/)
 
 * **Getting started with Django's Authentication System** | Julia Looney | [Google Drive pdf](https://drive.google.com/file/d/0BzKcUOrSOL4iZHZGXzdmbTR3X0U/view)
@@ -39,6 +41,8 @@
 * **Wicked Production SQLAlchemy** | Jason Myers | [Github](https://github.com/jasonamyers/wicked-sqlalchemy)
 
 * **Building an Industrial Monitoring System using Python & Django** | Michael Clark & Michael Hespenheide | [Google Drive](https://docs.google.com/presentation/d/1iEqFS2U1HQs36i2E5fqRKpX7GWrb3aEMI9VZOeicYmM/edit#slide=id.g30bd5cbf7e_0_28)
+
+* **Type uWSGI; Press Enter; What Happens?** | Philip James | [Speakerdeck Slides](https://speakerdeck.com/phildini/type-uwsgi-press-enter-what-happens-1)
 
 * **Workflow Engines Up and Running** | Ian Zelikman, Austin Hacker | [reveal.js Slides in Github](https://github.com/ianze/PyTN2018-Workflow-Engines)
 
