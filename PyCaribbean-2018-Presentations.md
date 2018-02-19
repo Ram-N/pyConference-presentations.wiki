@@ -4,7 +4,7 @@
 | Oh, I Found a Security Issue (PyCaribbean 2018) | [Markus Holtermann](https://twitter.com/m_holtermann)| [SpeakerDeck](https://speakerdeck.com/markush/oh-i-found-a-security-issue-pycaribbean-2018)
 |Learning Python: Tips from Cognitive Science, Jupyter, and Community |[Carol Willing](https://twitter.com/WillingCarol) |[SpeakerDeck](https://speakerdeck.com/willingc/learning-python-tips-from-cognitive-science-jupyter-and-community)
 |What can we learn from 1.1 billion GitHub events and 42 TB of code? |  [Felipe Hoffa](https://twitter.com/felipehoffa) |[Medium article](https://medium.com/@hoffa/400-000-github-repositories-1-billion-files-14-terabytes-of-code-spaces-or-tabs-7cfe0b5dd7fd)
-| |  []() |[]()
+|Learn by Doing |  [Josh Simmons](https://twitter.com/joshsimmons) | [Google Drive Slides](https://drive.google.com/file/d/1H4cu_53gMWj_kHyLNUmMn_-rZJhv-Frx/view),  [YT Video](https://youtu.be/uv7nDCpRnkk)
 | |  []() |[]()
 | |  []() |[]()
 
