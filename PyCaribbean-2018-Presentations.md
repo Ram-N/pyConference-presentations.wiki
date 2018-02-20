@@ -8,5 +8,9 @@
 |Improving Performance of Growing Django Apps |  [Williams Mendez](https://twitter.com/wmendezt) |[SpeakerDeck](https://speakerdeck.com/wm3ndez/improving-performance-of-growing-django-apps)
 |Software Engineering For Beginners |  [Kojo Idrissa](https://twitter.com/Transition) |[Github](https://github.com/kojoidrissa/pycaribbean_2018/tree/master/sefb)
 | Intro to Programming |  [Kojo Idrissa](https://twitter.com/Transition) |[Github](https://github.com/kojoidrissa/pycaribbean_2018/tree/master/intro_to_programming)
+|Clean Architecture in Python |  [Sebastian Buczyński](https://twitter.com/EnforcerPL) |[SlideDeck](https://t.co/M5DwdlwmsT)
 | |  []() |[]()
+| |  []() |[]()
+| |  []() |[]()
+
 
